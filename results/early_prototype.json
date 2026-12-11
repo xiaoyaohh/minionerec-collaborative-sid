@@ -1,0 +1,11 @@
+{
+  "scope": "Separate early finite-budget prototype, seeds 42 and 43; not test results for the later models",
+  "source_audit_sha256": "dddc455dfabd91db9f0d3e8d3d2c9b7f692eda3b69603755692b03d3c1072ea4",
+  "seed_count": 2,
+  "test_recall10_means": {
+    "content_div": 0.14912861239797043,
+    "content_cf_div": 0.1528788881535407,
+    "content_shuffled_cf_div": 0.14979042576660048
+  },
+  "interpretation": "Small positive Recall trend; paired intervals include zero; validation and NDCG did not consistently improve"
+}

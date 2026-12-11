@@ -1,0 +1,7 @@
+{
+  "train_file": "data/industrial/train.csv",
+  "valid_file": "data/industrial/valid.csv",
+  "output_dir": "artifacts/teacher",
+  "model": {"n_items": 3686, "max_length": 10, "hidden_size": 32, "dropout": 0.3, "num_heads": 1},
+  "training": {"seed": 42, "epochs": 50, "batch_size": 256, "learning_rate": 0.001, "weight_decay": 0.0001, "num_threads": 4}
+}

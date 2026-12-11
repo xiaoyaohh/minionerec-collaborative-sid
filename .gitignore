@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+!.env.example
+data/*
+!data/README.md
+artifacts/
+outputs/
+runs/
+*.pt
+*.safetensors
+*.npy
+*.npz
+*.whl
+*.pem
+*.key
+*.tar*
+*.zip
+.DS_Store
+.vscode/
+
+# Personal notes and drafts stay outside the public source tree.
+private/
+drafts/
+*.local.md

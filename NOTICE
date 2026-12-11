@@ -1,0 +1,19 @@
+MiniOneRec Collaborative SID Study
+Copyright 2026 xiaoyaohh and contributors.
+
+This repository is a learning reimplementation and controlled experimental study.
+SASRecModules_ori.py is derived from AkaliKong/MiniOneRec, licensed under Apache-2.0.
+Reference revision: 0cbd94de9ea58c59a6b05d4d1dbda7edf8d5b3b1
+Upstream: https://github.com/AkaliKong/MiniOneRec
+Upstream license: https://github.com/AkaliKong/MiniOneRec/blob/main/LICENSE
+
+Collaborative tokenization, residual quantization and diversity objectives were
+studied with reference to LETTER (Wang et al., CIKM 2024):
+https://github.com/HonghuiBao2000/LETTER
+https://arxiv.org/abs/2405.07314
+No claim is made that this is an official implementation or exact reproduction.
+
+The public export adapts local paths, command-line drivers and initialization
+imports. Source hashes and modification notes are in provenance/source_export.json.
+Later SFT/RL engineering, evaluation and troubleshooting were AI-assisted;
+implementation provenance is documented in docs/provenance.md.

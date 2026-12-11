@@ -1,0 +1,26 @@
+{
+  "condition": "content_div",
+  "split": "valid",
+  "checkpoint_dir": "artifacts/sft-seed42-run1/content_div/checkpoint-epoch003",
+  "sft_config_file": "artifacts/sft-seed42-run1/configs/content_div.json",
+  "backup_manifest_file": "artifacts/sft-seed42-run1/backup-manifest.json",
+  "sid_index_file": "artifacts/rqvae-seed42-run1/sid-export-epoch300/content_div/Industrial_and_Scientific.index.json",
+  "eval_file": "data/industrial/valid.csv",
+  "eval_file_sha256": "12bbb02bced0bd754a8b4e0f9ca4086416e30d12b0b73a2c95e7b195dd67385a",
+  "output_dir": "outputs/eval-valid-content_div",
+  "device": "cuda",
+  "batch_size": 4,
+  "num_beams": 50,
+  "recommend_k": 50,
+  "ks": [
+    1,
+    3,
+    5,
+    10,
+    20,
+    50
+  ],
+  "max_length": 512,
+  "seed": 42,
+  "max_examples": null
+}

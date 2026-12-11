@@ -1,0 +1,10 @@
+{
+  "scope": "Historical GPU environment, not a clean-machine reproduction guarantee",
+  "python": "3.12",
+  "torch": "2.8.0+cu128",
+  "transformers": "5.24.1",
+  "seed": 42,
+  "base_model": "Qwen/Qwen2.5-0.5B",
+  "base_model_revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "mini_reference_commit": "0cbd94de9ea58c59a6b05d4d1dbda7edf8d5b3b1"
+}

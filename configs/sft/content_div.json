@@ -1,0 +1,22 @@
+{
+  "train_file": "data/industrial/train.csv",
+  "valid_file": "data/industrial/valid.csv",
+  "item_file": "data/industrial/items.json",
+  "sid_index_file": "artifacts/rqvae-seed42-run1/sid-export-epoch300/content_div/Industrial_and_Scientific.index.json",
+  "base_model_dir": "artifacts/base-model",
+  "output_dir": "outputs/sft-content_div",
+  "num_epochs": 3,
+  "device": "cuda",
+  "train_config": {
+    "seed": 42,
+    "n_codes": 256,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0,
+    "max_length": 512,
+    "micro_batch_size": 4,
+    "grad_accum_steps": 32,
+    "max_grad_norm": 1.0,
+    "warmup_steps": 20,
+    "sid_index_sha256": "5922887357d28d010d383a6e1826ad7e30feacb769cdaf9afa1cdb69b26ae6b3"
+  }
+}

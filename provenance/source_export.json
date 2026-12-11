@@ -1,0 +1,175 @@
+{
+  "scope": "Public portability export. Paths, private operations and assets are excluded. Source hashes document origin; this is not the original frozen runner identity.",
+  "files": {
+    "SASRecModules_ori.py": {
+      "source_sha256": "76ef521d9ad16dcf87f85f89604749103db6f087754a3210505bc22180a11bb3",
+      "published_sha256": "d0cb9c653206cff63567cb09a9328304bd1ea75be7095672d43dc4d630765bdc",
+      "source_variant": "local implementation"
+    },
+    "teacher_model.py": {
+      "source_sha256": "3883469e6b6b8041066c1d2c8b383a598ebb1469bbe5b3c900b62e77cda8b981",
+      "published_sha256": "99f43b34b1fcc3994e2f8995b4fc04433d51553e70e8c71e38be832b36635f3a",
+      "source_variant": "local implementation"
+    },
+    "teacher_data.py": {
+      "source_sha256": "1aa1a55167ab177aea3987806e084acd509fa7298b87dc7b75af9462761a5865",
+      "published_sha256": "40d6f2abbcc0f2e81542295e37f4abb170ce4bb9529f141b630c366abc53fc42",
+      "source_variant": "local implementation"
+    },
+    "train_teacher.py": {
+      "source_sha256": "bb834c150484bffffea17725dc88c165ff1fd0a3f82de5ab6df82db95ecf92af",
+      "published_sha256": "69b4e592cb97e9c8620d795579770b4330b1454e292309287d576c32e36bf82d",
+      "source_variant": "local implementation"
+    },
+    "rqvae_model.py": {
+      "source_sha256": "6ff54244f20dd7cbedc909c504367090a20ddbb7b4bc56393d6745cb5d1370ba",
+      "published_sha256": "1bf78f5d6ccae693373036a80783f3450b9f554f1481534f6b409f848f7d6728",
+      "source_variant": "local implementation"
+    },
+    "rqvae_data.py": {
+      "source_sha256": "c7b828cfeea1206fb36f9dd6ae01c9495bc15bafae4609be50af18091210a40c",
+      "published_sha256": "9cbe4184e99f8ba02e65e5be78b6e59d980ced49b32d2e53ac0673d70964ebd0",
+      "source_variant": "local implementation"
+    },
+    "train_rqvae.py": {
+      "source_sha256": "f81c9db8cf3d6d967d194c6381c42775eaaac3771be3ecad0afe2565e5a961b0",
+      "published_sha256": "fe77d7c48813006d20a43f57d5775bbf30a75d7e7a9f63f533299c78220d1a21",
+      "source_variant": "local implementation"
+    },
+    "export_sid.py": {
+      "source_sha256": "78bf72c8f519ec7328a732d0fe0b6752db3afa73df5ed437e0017f5ad71a3d21",
+      "published_sha256": "9a4adf44c2232208fbaa39f82984fb556a6ff52dc1c787d95b794ab8e0265f62",
+      "source_variant": "local implementation"
+    },
+    "run_export_sid.py": {
+      "source_sha256": "959ea93b21e4a55f9f4f4ac1f1163d8c5a25f980ecd9082e1f8a23c16435b8f0",
+      "published_sha256": "27b77f635dd6e04e7ce56a0328d772b873c71bb37110807d9c6cf8fe94de325f",
+      "source_variant": "local implementation"
+    },
+    "sft_data.py": {
+      "source_sha256": "ced74e66aa7fc30e29f68cfc74d8d12dfd6b841e485871f808cbd38053ce0b03",
+      "published_sha256": "01995de2174475c80d5dd073c55cf9013eaa4317a4b63ab6822c229eedf63dd3",
+      "source_variant": "local implementation"
+    },
+    "sft_model.py": {
+      "source_sha256": "43ef704843791e8dd535dc40336b396ca339232694edd128c515602a6d339f87",
+      "published_sha256": "c91267cb97f22ee8d1683d3d095c635ba099a321cf3ceffd64fa2b45c708a53f",
+      "source_variant": "local implementation"
+    },
+    "sft_tokens.py": {
+      "source_sha256": "e68bbf05722a303470d35d90e313bb4d4b88593c17a2fd3fd99b8aca8738e451",
+      "published_sha256": "a3fd250a607bf74431f9ae3182caa14e9d5fc8ea089e44d850e3342015748f47",
+      "source_variant": "local implementation"
+    },
+    "sft_scheduler.py": {
+      "source_sha256": "f15f04ba4ab4fdbfd409aea5704712cf70b079c4fa0e9dc0f33dedab0610c5fa",
+      "published_sha256": "424ad86875deab97dba537d9377e706de762d2983d58a7e2a9a8d12b4bcd242b",
+      "source_variant": "local implementation"
+    },
+    "sft_checkpoint.py": {
+      "source_sha256": "44f61267b28024a6ffd5ec16a90bd2496adbecc1ac561264986cb95338840f8b",
+      "published_sha256": "32f4fb9ad706d4dd8dd90f5d78f676f4aa41cb3a1111a5ece15e2f5d29a3cb0c",
+      "source_variant": "local implementation"
+    },
+    "train_sft.py": {
+      "source_sha256": "1da88267589c56b98efc6364dbd5234eb670406565c4a3f9bdb7cd918e280580",
+      "published_sha256": "68aac965f063231f788510f5d6e6b0d155b81836484450eb344ec49da87f4142",
+      "source_variant": "local implementation"
+    },
+    "run_sft.py": {
+      "source_sha256": "1033a2907348a2454dcfa9ab4d2e7c4c3b6f765e17cbf4ba4b552317f954bfff",
+      "published_sha256": "5f276758a1b95e2639a35b02a9315218f3b3db485356e22211e6dfce3dbace87",
+      "source_variant": "local implementation"
+    },
+    "sid_constraints.py": {
+      "source_sha256": "d6a0b590740d60fa5822c0f2e41e7cb8d60e4eaf2c6ba676a46d28c912bc8081",
+      "published_sha256": "0a4af00e9e41789f5d913712badd51a9fc0edca3cfd08421070770adf11964e8",
+      "source_variant": "local implementation"
+    },
+    "generate_rec.py": {
+      "source_sha256": "8fd7fb3227a91d4645d53ae2054c5a887191569a920b2f566a4aee5df408dc21",
+      "published_sha256": "35392cd395d1e971b609b921b42ee9074c522a93d80bcc4feea28b07783aff4b",
+      "source_variant": "local implementation"
+    },
+    "rec_metrics.py": {
+      "source_sha256": "4f3f884089687b51eadca8df6142e7f0a737d6368f67f43d3221f6e44c556b11",
+      "published_sha256": "634d04eef730293af4bb7b5a6cfac710896d0fac59f4a0602d70cb48b17cafc3",
+      "source_variant": "local implementation"
+    },
+    "run_rec_eval.py": {
+      "source_sha256": "8ac57ca6fa00fa880df20f63189c5939dea862d787462d41c9727eb6ab5eb58c",
+      "published_sha256": "189ec3bba687c19d530081f7d8524a35f5200a5fb2434497525a3c0816159d8f",
+      "source_variant": "local implementation"
+    },
+    "rl_checkpoint.py": {
+      "source_sha256": "a25901be7f5bc358dad350f5df5034273930825415f443e79ff9bd59eaacb014",
+      "published_sha256": "aa8cf01bb80136d1577a16ba8de2d1243a057d25a75a687fd84b84e22d9bea51",
+      "source_variant": "auxiliary-loss frozen implementation"
+    },
+    "rl_data.py": {
+      "source_sha256": "7efdb905d1a9b97d9857f00f0ec4e5a19f1807776e684f517e7d11d4624779bc",
+      "published_sha256": "04a223637ef0689f0a9c643ee5b81cb668c010d1d0dfe69cb87e0a62ea0ea876",
+      "source_variant": "auxiliary-loss frozen implementation"
+    },
+    "rl_generation.py": {
+      "source_sha256": "4bf647c4225b004521be9c8355426683fa0fa5b8048464e577f569cec223a4cf",
+      "published_sha256": "050cfa4a41187e8cfe523fdc05db6f6ae48e080e430b69bf402ad10825169839",
+      "source_variant": "auxiliary-loss frozen implementation"
+    },
+    "rl_rewards.py": {
+      "source_sha256": "06fffee08290cfa9bf867d56a97f0b1186b40fddb5f0fbe8d372f657e3920e32",
+      "published_sha256": "e14aafd51f6df920d31191067977b54a162a4514e8fd891b219e1129dab15cc3",
+      "source_variant": "auxiliary-loss frozen implementation"
+    },
+    "rl_loss.py": {
+      "source_sha256": "9423706a08fbd80519af0f1ba1b0cbad075c3bdcbfb7d853f2426a46e3cfa5aa",
+      "published_sha256": "75969dc39f995de4c37ad74f7b4a76f6e00cff2ec39a7701a69cde9bbe4d02ec",
+      "source_variant": "auxiliary-loss frozen implementation"
+    },
+    "rl_training.py": {
+      "source_sha256": "6088192086e9120ddf9d3ca157f470041ca9b3ad919e8db52df09f83b3685663",
+      "published_sha256": "069e140cd372619fe14b0a4ff2b4a7f1f203a1d7ef77c54ecf2d43e1dbdee8f1",
+      "source_variant": "auxiliary-loss frozen implementation"
+    },
+    "rl_master_optimizer.py": {
+      "source_sha256": "2809d7eb7ebe183241045b081e4884df0f4bfe1ebc3c1055ded9b27dba3b8787",
+      "published_sha256": "74701d7de36769da083ea36f13e384e057fc618889214374e63f7ee3af0f54f1",
+      "source_variant": "auxiliary-loss frozen implementation"
+    },
+    "rl_sft_aux.py": {
+      "source_sha256": "ec136ac938868698bd0426637c8a14b202b45ffeac94a314a992ebb38dcfde06",
+      "published_sha256": "a4569539cbf7863dfdb6a2be786f757aec42f021a4dced25646e1840a3655a57",
+      "source_variant": "auxiliary-loss frozen implementation"
+    },
+    "run_rl.py": {
+      "source_sha256": "d24d4006fac2657299b45e1620ec1d9a51f28e340321dacab13ebc3699c5d87e",
+      "published_sha256": "70ddf88f58feb21b1011e963aef271fa836d7493cba45f9742119f2bf5bab4c2",
+      "source_variant": "auxiliary-loss frozen implementation"
+    },
+    "run_rl_eval.py": {
+      "source_sha256": "0cfad65cbbe68447676b8f4ea4a0762986babba8479796ccfe7a5c1ae4e80a93",
+      "published_sha256": "a350c58fca2cb4b52ef804c3be1c62ffe8afe23e454d8381bd77495be5796b34",
+      "source_variant": "auxiliary-loss frozen implementation"
+    },
+    "run_rqvae.py": {
+      "source_sha256": "32e94c8cd14bf316128eecedd6879c0a44b7ff530f62b36e271a1aa8be6330d0",
+      "published_sha256": "1ee845e0059299391898cdc09ca29380101af14b28ff47a0816d47dfab037c17",
+      "changes": "portable asset arguments and explicit --train; training/loss loop unchanged"
+    },
+    "run_teacher.py": {
+      "source_sha256": null,
+      "published_sha256": "80d17db9be8fbfcb077bef780f11b2e330363dabd1f80651f2fd0cc11829f3d6",
+      "source_variant": "portable public driver added without rerunning formal experiments"
+    },
+    "export_teacher.py": {
+      "source_sha256": null,
+      "published_sha256": "a2939b3b748063f7cb554ecdaaa292ca75ee7e0377d93193aa56fb4776d8765f",
+      "source_variant": "portable public driver added without rerunning formal experiments"
+    },
+    "initialize_rqvae.py": {
+      "source_sha256": null,
+      "published_sha256": "8ed54c5b97b63a1f82b9fe6e8c7f6fa9c3487a963eeadf0b098b0670f721bd6a",
+      "source_variant": "portable public driver added without rerunning formal experiments"
+    }
+  }
+}

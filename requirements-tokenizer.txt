@@ -1,0 +1,2 @@
+-r requirements.txt
+k-means-constrained==0.9.1
